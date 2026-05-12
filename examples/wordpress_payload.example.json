@@ -1,0 +1,10 @@
+{
+  "device_id": "demo_lift_01",
+  "device_name": "Demo Lift 01",
+  "distance_mm": 1248,
+  "temperature_c": 23.4,
+  "humidity_pct": 45.8,
+  "status": "OK",
+  "sensor_online": true,
+  "updated_at": "2026-05-12T12:00:00Z"
+}
